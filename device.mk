@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-LOCAL_PATH := device/ums312/H100
+LOCAL_PATH := device/eebbk/H100
 
 # Preserve Unisoc recovery runtime files extracted from the stock boot image.
 SPRD_RECOVERY_ROOT_FILES := \

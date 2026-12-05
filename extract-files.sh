@@ -9,7 +9,7 @@
 set -e
 
 DEVICE=H100
-VENDOR=ums312
+VENDOR=eebbk
 
 # Load extract_utils and do some sanity checks
 MY_DIR="${BASH_SOURCE%/*}"

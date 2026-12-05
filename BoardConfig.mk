@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/ums312/H100
+DEVICE_PATH := device/eebbk/H100
 
 # For building with minimal manifest
 ALLOW_MISSING_DEPENDENCIES := true
@@ -55,7 +55,7 @@ BOARD_MKBOOTIMG_ARGS += --tags_offset $(BOARD_KERNEL_TAGS_OFFSET)
 BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_KERNEL_SEPARATED_DTBO := true
 TARGET_KERNEL_CONFIG := H100_defconfig
-TARGET_KERNEL_SOURCE := kernel/ums312/H100
+TARGET_KERNEL_SOURCE := kernel/eebbk/H100
 
 # Kernel - prebuilt
 TARGET_FORCE_PREBUILT_KERNEL := true
